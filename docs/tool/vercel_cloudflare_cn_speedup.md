@@ -11,7 +11,7 @@
 ### 推荐节点：
 
 * `vercel.cdn.cyfan.top`
-* `vercel.cdn.yt-blog.top`
+* `vercel.cdn.fgx0.cn`
 * `vercel-cname.xingpingcn.top`
 
 
@@ -35,5 +35,5 @@
 ## 参考资料
 
 * [CfSpeedDns 优选 IP](https://ip.164746.xyz/)
-* [推一下 Vercel 加速节点](https://www.yt-blog.top/9952/)
+* [推一下 Vercel 加速节点](https://blog.fgx0.cn/9952/)
 * [提升部署在 Cloudflare、Vercel 或 Netlify 的网页在中国的访问速度和稳定性](https://github.com/xingpingcn/enhanced-FaaS-in-China)
